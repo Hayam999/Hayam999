@@ -53,10 +53,10 @@ If you're looking for a developer who can turn your ideas or designs into a comp
 <a href="https://www.linkedin.com/in/hayam-k-mohammed/" target="_blank">
 <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
 </a>
-<a href="https://www.facebook.com/hayamkamall/" target="_blank">
+<a href="https://www.facebook.com/share/19quTw4uUW/" target="_blank">
 <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40"/>
 </a>
-<a href="https://www.instagram.com/hayam.kamal71/" target="_blank">
+<a href="https://www.instagram.com/hayam99998?avpt=MXFpNW45OXh4Z2dyeg==" target="_blank">
 <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40"/>
 </a>
 </p>
